@@ -1,0 +1,24 @@
+vllm_ascend/model_executor/warmup/kernel_warmup.py
+  s_b0f02e6a163096::t_7d2bbe482d19ec 224-227
+tests/ut/model_executor/warmup/test_jit_warmup_dflash.py
+  s_b0f02e6a163096::t_7d2bbe482d19ec 20-22,25,51,57-58,63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ce1a04b586166da7d919d686e0c9b5318734dbc7",
+  "prompts": {},
+  "sessions": {
+    "s_b0f02e6a163096": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27275-958f-7810-b29c-4c6bc5c18e5d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Secluded-Ocean <smilesmiletcx@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7d2bbe482d19ec": 10
+  }
+}
