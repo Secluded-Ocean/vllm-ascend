@@ -1,0 +1,22 @@
+vllm_ascend/ops/triton/docs/prepare_dflash_inputs.md
+  s_b0f02e6a163096::t_611cd7b9bab623 44-45,60-61,73,112,121,132-152,165-172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0ef54a5a41bb588d0fb7e225653a605880c469f8",
+  "prompts": {},
+  "sessions": {
+    "s_b0f02e6a163096": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27275-958f-7810-b29c-4c6bc5c18e5d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Secluded-Ocean <smilesmiletcx@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_611cd7b9bab623": 10
+  }
+}
